@@ -7,3 +7,8 @@
 .navbar-custom {
   background-color: #ffe06a;
 }
+
+.row {
+  padding: 10px;
+  margin: 10px;
+}
