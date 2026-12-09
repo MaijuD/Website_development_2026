@@ -496,6 +496,14 @@ p {
   }
 }
 
+@media (max-width: 1024px) {
+  .about-section__image {
+    height: auto;
+    min-height: 400px;
+    object-fit: contain;
+  }
+}
+
 /* Hoito-ohjeet section */
 .hoito-ohjeet {
   display: grid;
@@ -513,6 +521,14 @@ p {
   height: 100%;
   min-height: 300px;
   object-fit: cover;
+}
+
+@media (max-width: 1024px) {
+  .hoito-ohjeet__image {
+    height: auto;
+    min-height: 400px;
+    object-fit: contain;
+  }
 }
 
 .hoito-ohjeet__text h2,
