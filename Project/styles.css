@@ -174,6 +174,8 @@ p {
 }
 
 .hero-home .description {
+  position: relative;
+  z-index: 5;
   max-width: 440px;
   margin: -200px auto 0;
   padding: 0 1rem;
@@ -325,7 +327,7 @@ p {
 /* Hero-inner */
 .hero-inner {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   box-sizing: border-box;
   height: 500px;
   display: flex;
@@ -340,7 +342,7 @@ p {
 
 .hero-inner .panel {
   position: relative;
-  z-index: 1;
+  z-index: 5;
   isolation: isolate;
   width: min(420px, 90vw);
   min-height: 360px;
@@ -352,6 +354,11 @@ p {
   padding: 45px 40px;
 }
 
+.hero-inner .beetle-window,
+.hero-inner .hero-logo {
+  pointer-events: none;
+}
+
 .hero-inner .headline {
   width: 100%;
   height: auto;
@@ -359,6 +366,8 @@ p {
 }
 
 .hero-inner .description {
+  position: relative;
+  z-index: 5;
   max-width: 440px;
   margin: -200px auto 0;
   padding: 0 1rem;
