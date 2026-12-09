@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rieputattoo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Platypi:ital,wght@0,300..800;1,300..800&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="menu.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="navbar">
+      <a class="logo" href="/" aria-label="Rieputattoo – etusivu">
+        <img src="/images/rieputattoo_logo_musta.png" alt="Rieputattoo" />
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Avaa navigaatio"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="primary-navigation" aria-label="Päänavigaatio">
+        <a href="galleria.html">Galleria</a>
+        <a href="ajanvaraus.html">Ajanvaraus</a>
+        <a href="saapuminen.html">Saapuminen</a>
+        <a href="hoito-ohjeet.html">Hoito-ohjeet</a>
+      </nav>
+    </header>
+    <!-- Hero section -->
+    <main class="hero">
+      <!-- Desktop beetles -->
+      <div class="beetle-window beetle-window--left" aria-hidden="true">
+        <img src="images/rieputatto_kuoriainen.png" alt="" />
+      </div>
+      <div class="beetle-window beetle-window--right" aria-hidden="true">
+        <img src="images/rieputatto_kuoriainen.png" alt="" />
+      </div>
+
+      <!-- Mobile beetles -->
+      <div class="beetle-window beetle-window--top" aria-hidden="true">
+        <img src="images/rieputatto_kuoriainen.png" alt="" />
+      </div>
+
+      <section class="panel" aria-label="Bold Lines, Soft Chaos">
+        <img class="frame" src="images/border_1.png" alt="" />
+        <img
+          class="panel-logo"
+          src="images/rieputattoo_merkki_musta (1).png"
+          alt="Rieputattoo"
+        />
+        <img
+          class="headline"
+          src="images/slogan.png"
+          alt="Bold lines, soft chaos"
+        />
+      </section>
+
+      <h5 class="description">
+        Neotraditional, illustrative ja old school – tyyliset tatuoinnit
+        Jyväskylän keskustasta.
+        <a href="/ajanvaraus.html">Varaa aika</a> tai
+        <a href="/galleria.html">katso galleria</a> nähdäksesi lisää.
+      </h5>
+
+      <div class="beetle-window beetle-window--bottom" aria-hidden="true">
+        <img src="images/rieputatto_kuoriainen.png" alt="" />
+      </div>
+    </main>
+    <!-- About section -->
+    <section class="about-section" aria-labelledby="about-title">
+      <img
+        class="about-section__image"
+        src="images/reetta_esittelykuva.png"
+        alt="Reetta, Rieputattoo tatuoija"
+      />
+
+      <div class="about-section__text">
+        <h2 id="about-title">Moikka, olen Reetta eli Rieputattoo!</h2>
+        <p>
+          Aloitin tatuointiurani vuonna 2023 ja työskentelen kolmen hengen
+          studiolla nimeltä Hoivalaitos, aivan Jyväskylän keskustassa.
+        </p>
+        <p>
+          Panostan työssäni vahvasti asiakaslähtöisyyteen ja suunnittelen
+          jokaisen tatuoinnin istumaan yksilöllisesti juuri sinun kehollesi.
+          Erityisosaamistani ovat neotraditional, illustrative ja old school
+          –tyyliset tatuoinnit. Kiinnitän erityistä huomiota siihen, että
+          tatuointi pysyy selkeänä ja kauniina vuosienkin päästä.
+        </p>
+
+        <p>
+          Teen mielelläni luontoaiheita, lemmikkipotretteja, sekä fantasia- ja
+          mytologiahahmoja, mutta toteutan taidokkaasti myös muita ideoita,
+          joten älä epäröi laittaa viestiä! Pidän huolen siitä, että
+          asiakkaanani olosi on aina tervetullut, turvallinen ja kuultu &lt;3
+        </p>
+      </div>
+    </section>
+  </body>
+  <!-- Footer section -->
+  <footer class="index-footer">
+    <a class="footer__top" href="#top" aria-label="Takaisin sivun alkuun">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </a>
+  </footer>
+</html>
