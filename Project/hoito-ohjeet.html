@@ -11,6 +11,11 @@
       href="https://fonts.googleapis.com/css2?family=Platypi:ital,wght@0,300..800;1,300..800&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap"
       rel="stylesheet"
     />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
     <script src="menu.js" defer></script>
   </head>
@@ -37,13 +42,136 @@
       <nav class="nav-links" id="primary-navigation" aria-label="Päänavigaatio">
         <a href="galleria.html">Galleria</a>
         <a href="ajanvaraus.html">Ajanvaraus</a>
-        <a href="saapuminen.html">Saapuminen</a>
         <a href="hoito-ohjeet.html">Hoito-ohjeet</a>
+        <a href="saapuminen.html">Saapuminen</a>
       </nav>
     </header>
   </body>
+  <!-- Hero section -->
+  <main class="hero hero-inner">
+    <!-- Desktop beetles -->
+    <div class="beetle-window beetle-window--left" aria-hidden="true">
+      <img src="images/rieputatto_kk_pink.png" alt="" />
+    </div>
+    <div class="beetle-window beetle-window--right" aria-hidden="true">
+      <img src="images/rieputatto_kk_pink.png" alt="" />
+    </div>
+
+    <!-- Mobile beetles -->
+    <div class="beetle-window beetle-window--top" aria-hidden="true">
+      <img src="images/rieputatto_kk_pink.png" alt="" />
+    </div>
+
+    <section class="panel" aria-label="Hoito-ohjeet">
+      <img class="headline" src="images/hoito@2x.png" alt="Hoito-ohjeet" />
+    </section>
+
+    <h5 class="description">
+      Onnea uudesta tatuoinnista! Hyvin hoidettu tatuointi näyttää paremmalta ja
+      kestää aikaa.
+    </h5>
+
+    <div class="beetle-window beetle-window--bottom" aria-hidden="true">
+      <img src="images/rieputatto_kk_pink.png" alt="" />
+    </div>
+    <img
+      class="hero-logo"
+      src="images/rieputattoo_merkki_musta (1).png"
+      alt="Rieputatto"
+    />
+  </main>
+  <!-- Hoito-ohjeet -->
+  <!-- Ennen tatuointia -->
+  <section class="hoito-ohjeet" aria-labelledby="hoito-title">
+    <div class="hoito-ohjeet__text">
+      <h2 id="hoito-title">Ennen tatuointia</h2>
+      <p>
+        ✦ Rasvaa tatuoitavaa aluetta viikkoa / paria ennen varattua aikaa sekä
+        juo riittävästi vettä.
+      </p>
+      <p>
+        ✦ Syö ja nuku hyvin ennen tatuointiaikaa. Ajalle suosittelen ottamaan
+        mukaan juotavaa ja pientä evästä. Studiolta löytyy jääkaappi ja mikro
+        sekä kahvikone.
+      </p>
+
+      <p>✦ Vältä alkoholia ja raskasta urheilua edeltävänä päivänä.</p>
+      <p>
+        ✦ Pue rennot ja mukavat vaatteet, jotka saavat likaantua. Mustetta
+        saattaa levitä vaatteille.
+      </p>
+    </div>
+    <img
+      class="hoito-ohjeet__image"
+      src="images/reetta_hoito-ohjeet_1.png"
+      alt="Reetta tatuoimassa"
+    />
+  </section>
+  <!-- Tatuoinnin jälkeen -->
+  <div class="jalkeen__text">
+    <h2 id="jalkeen-title">Tatuoinnin jälkeen</h2>
+    <p>
+      ✦ Käymme hoito-ohjeet läpi tatuoimisen jälkeen ja saat ne mukaan
+      kirjallisena.
+    </p>
+    <p>
+      ✦ Ota kelmu pois 2 -6 tunnin kuluttua tatuoimisesta. Tatuointia ei
+      tarvitse suojata enää uudestaan kuin vain poikkeustapauksissa.
+    </p>
+    <p>
+      ✦ Kelmun poiston jälkeen pese tatuointi vedellä ja anna hengittää ilman
+      rasvaa seuraavaan aamuun. Vältä koskettelua sekä päällä nukkumista.
+    </p>
+    <p>
+      ✦ Pese tatuointia vedellä ammuin illoin ja levitä rasvaa ohuelti jokaisen
+      pesukerran jälkeen. Rasvakertoja voi lisätä, mikäli iho tuntuu kuivalta.
+      Rasvana suosittelemme käytettäväksi esimerkiksi Bevita R-voidetta tai
+      tatuointirasvaa kuten Easytattoo, Hustle Butter tms
+    </p>
+    <p>
+      ✦ Tatuointi voi olla kuumottava, kipeä ja turvoksissa. Flunssa- ja
+      kuumeoireita voi ilmaantua tatuoimisen jälkeen.
+    </p>
+    <p>
+      ✦ Tatuoinnista irtoaa ensimmäisen viikon aikana rupea, jota ei saa itse
+      repiä irti. Rupi lähtee rasvausten ja pesujen yhteydessä itsestään pois.
+    </p>
+    <p>
+      ✦ Ihon alkaessa tuntumaan parantuneelta, rasvaa tatuointia vielä 1 – 2
+      viikkoa kerran tai kaksi päivässä.
+    </p>
+  </div>
+
+  <!-- Vältä -->
+  <section class="hoito-ohjeet" aria-labelledby="hoito-title">
+    <img
+      class="hoito-ohjeet__image"
+      src="images/reetta_hoito-ohjeet_2.png"
+      alt="Reetta tatuoimassa"
+    />
+    <div class="hoito-ohjeet__text">
+      <h2 id="valta">Vältä</h2>
+      <p>
+        ✦ Hankaavia vatteita, likaa tatioinnissa sekä varo työskennelläsi
+        esimerkiksi lian sekä kemikaalien kanssa.
+      </p>
+      <p>
+        ✦ Saunominen, uiminen ja kylpeminen altaissa kielletty 2 viikon ajan.
+      </p>
+      <p>
+        ✦ Vältä tatuoniin altistumista auringolle seuraavat 2 kk ajan tatuoinnin
+        ottamisesta ja suojaa korkealla suojakertoimella tai vaatteilla
+        seuraavan kesän ajan.
+      </p>
+      <p>
+        ✦ Vältä hikoilua viikon verran. Jos ilmenee voimakasta turvotusta, kovaa
+        kipua, märkimistä tai kuumotusta – ota yhteyttä tatuoijaasi tai
+        terveydenhuoltoon.
+      </p>
+    </div>
+  </section>
   <!-- Footer section -->
-  <footer class="footer">
+  <footer class="hoito-ohjeet-footer">
     <a class="footer__top" href="#top" aria-label="Takaisin sivun alkuun">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M12 19V5M5 12l7-7 7 7" />
